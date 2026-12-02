@@ -7,6 +7,8 @@ The Release workflow moves everything under `[Unreleased]` into a dated section 
 
 ## [Unreleased]
 
+## [26.12.2] - 2026-12-02
+
 ### Fixed
 
 - The open chat no longer turns blank when a single-page site changes the page without a reload (chat-component 26.12.2).
