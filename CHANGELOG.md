@@ -7,6 +7,11 @@ The Release workflow moves everything under `[Unreleased]` into a dated section 
 
 ## [Unreleased]
 
+### Fixed
+
+- Recover on its own when a tab left open for a long time loses its connection silently: the widget now notices the dead connection within seconds, shows "Connection lost. Reconnecting..." and reconnects without a page reload (chat-component 26.12.4).
+- Retrying a message that was not delivered keeps it visible in the chat instead of hiding it as a thread reply (chat-component 26.12.4).
+
 ## [26.12.2] - 2026-12-02
 
 ### Fixed
